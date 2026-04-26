@@ -1,0 +1,6 @@
+# Chỉ giữ lại 3 file web app
+*
+!.gitignore
+!app.py
+!tien_dien_tool.py
+!requirements.txt
